@@ -24,3 +24,7 @@ Route::resource('obat', ObatController::class);
 Route::get('/kunjungan/export-excel', [KunjunganController::class, 'exportExcel'])->name('kunjungan.excel');
 Route::get('/kunjungan/export-pdf', [KunjunganController::class, 'exportPdf'])->name('kunjungan.pdf');
 Route::resource('kunjungan', KunjunganController::class);
+$kunjunganTerbaru = Kunjungan::with(['siswa', 'obat'])
+    ->latest('tanggal_kunjungan')
+    ->latest()
+    ->get(); 

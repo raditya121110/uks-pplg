@@ -18,7 +18,7 @@
     </tr>
 </table>
 
-<h3>5 Kunjungan Terbaru</h3>
+<h3>Semua Kunjungan</h3>
 <table border="1" cellpadding="6">
     <tr>
         <th>Tanggal</th>
